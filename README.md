@@ -3,8 +3,8 @@
 - 🌱 I’m currently learning python
 <!--- - 💞️ I’m looking to collaborate on ... --->
 - 📫 How to reach me: 
-    @d13n@infosec.exchange on mastodon
-    d13n.net on www
+   + \@d13n@infosec.exchange on mastodon
+   + https://d13n.net/ on www
 
 <!---
 d13nde/d13nde is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
